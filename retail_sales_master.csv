@@ -1,0 +1,16 @@
+order_id,order_date,customer_id,customer_name,city,region,segment,category,sales_amount,delivery_days,order_status,order_tier,delivery_status
+5001,2026-10-02,101,"Arijit Sen",Kolkata,East,Corporate,Electronics,18500.00,3,Delivered,"Medium Value",On-Time
+5002,2026-10-04,102,"Moumita Das",Durgapur,East,Retail,"Office Supplies",2400.00,6,Delivered,"Low Value",Delayed
+5003,2026-10-05,103,"Rohan Verma",Mumbai,West,Corporate,Furniture,32000.00,4,Delivered,"High Value",On-Time
+5004,2026-10-07,104,"Sneha Patil",Pune,West,Retail,Electronics,9500.00,7,Returned,"Low Value","Not Delivered"
+5005,2026-10-10,105,"Karthik Nair",Bengaluru,South,Corporate,Electronics,45000.00,2,Delivered,"High Value",On-Time
+5006,2026-10-12,106,"Ananya Roy",Bishnupur,East,Retail,"Office Supplies",1800.00,5,Delivered,"Low Value",Delayed
+5007,2026-10-15,107,"Vikram Sharma",Delhi,North,Wholesale,Furniture,28000.00,8,Delivered,"High Value",Delayed
+5008,2026-10-18,108,"Priya Menon",Chennai,South,Retail,Electronics,12000.00,3,Cancelled,"Medium Value","Not Delivered"
+5009,2026-10-20,109,"Sourav Mondal",Asansol,East,Wholesale,"Office Supplies",15500.00,6,Delivered,"Medium Value",Delayed
+5010,2026-10-22,110,"Neha Gupta",Jaipur,North,Retail,Furniture,14000.00,4,Delivered,"Medium Value",On-Time
+5011,2026-11-01,101,"Arijit Sen",Kolkata,East,Corporate,Furniture,22000.00,3,Delivered,"Medium Value",On-Time
+5012,2026-11-04,103,"Rohan Verma",Mumbai,West,Corporate,Electronics,39000.00,2,Delivered,"High Value",On-Time
+5013,2026-11-08,105,"Karthik Nair",Bengaluru,South,Corporate,"Office Supplies",8500.00,3,Delivered,"Low Value",On-Time
+5014,2026-11-12,107,"Vikram Sharma",Delhi,North,Wholesale,Electronics,19500.00,9,Returned,"Medium Value","Not Delivered"
+5015,2026-11-15,102,"Moumita Das",Durgapur,East,Retail,Electronics,11200.00,5,Delivered,"Medium Value",Delayed
